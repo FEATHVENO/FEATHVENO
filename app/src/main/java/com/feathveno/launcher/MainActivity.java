@@ -1,22 +1,25 @@
-package com.feathveno.launcher;
+x
+o
+x
+xpackage com.feathveno.launcher;
 
 import android.app.Activity;
 import android.os.Bundle;
 import android.graphics.Color;
 import android.view.Gravity;
-import android.widget.LinearLayout;
-import android.widget.TextView;
+import android.widget.*;
 
 public class MainActivity extends Activity {
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        LinearLayout layout = new LinearLayout(this);
-        layout.setOrientation(LinearLayout.VERTICAL);
-        layout.setGravity(Gravity.CENTER);
-        layout.setBackgroundColor(Color.rgb(15, 18, 28));
-        layout.setPadding(24, 24, 24, 24);
+        LinearLayout main = new LinearLayout(this);
+        main.setOrientation(LinearLayout.VERTICAL);
+        main.setGravity(Gravity.CENTER);
+        main.setPadding(30, 30, 30, 30);
+        main.setBackgroundColor(Color.rgb(10, 15, 30));
 
         TextView title = new TextView(this);
         title.setText("FEATHVENO");
@@ -25,14 +28,27 @@ public class MainActivity extends Activity {
         title.setGravity(Gravity.CENTER);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText("Minecraft Java Launcher");
-        subtitle.setTextSize(16);
+        subtitle.setText("MINECRAFT JAVA LAUNCHER");
+        subtitle.setTextSize(13);
         subtitle.setTextColor(Color.LTGRAY);
         subtitle.setGravity(Gravity.CENTER);
 
-        layout.addView(title);
-        layout.addView(subtitle);
+        main.addView(title);
+        main.addView(subtitle);
 
-        setContentView(layout);
+        String[] items = {
+            "PLAY", "VERSIONS", "MODS",
+            "SKINS & CAPES", "SETTINGS"
+        };
+
+        for (String item : items) {
+            Button button = new Button(this);
+            button.setText(item);
+            main.addView(button);
+        }
+
+        setContentView(main);
     }
-}
+}import android.app.Activity;
+.
+c

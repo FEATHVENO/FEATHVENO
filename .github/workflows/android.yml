@@ -1,7 +1,7 @@
+
 name: FEATHVENO APK Build
 
 on:
-
   push:
     branches: [main]
   workflow_dispatch:
@@ -25,6 +25,8 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          accept-android-sdk-licenses: false
 
       - name: Accept Android SDK licenses
         run: yes | sdkmanager --licenses
@@ -45,3 +47,4 @@ jobs:
         with:
           name: FEATHVENO-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+

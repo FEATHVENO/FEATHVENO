@@ -1,7 +1,7 @@
 name: FEATHVENO APK Build
 
 on:
-o
+
   push:
     branches: [main]
   workflow_dispatch:

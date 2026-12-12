@@ -1,7 +1,5 @@
-x
-o
-x
-xpackage com.feathveno.launcher;
+
+package com.feathveno.launcher;
 
 import android.app.Activity;
 import android.os.Bundle;
@@ -49,6 +47,4 @@ public class MainActivity extends Activity {
 
         setContentView(main);
     }
-}import android.app.Activity;
-.
-c
+}
